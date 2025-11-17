@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View, ScrollView, TextInput } from 'react-native';
 
-/* -------------------- GENERIC FLEX PREVIEW LAYOUT -------------------- */
 const PreviewLayout = ({ label, children, values, selectedValue, setSelectedValue }) => (
   <View style={{ padding: 10 }}>
     {label && <Text style={styles.label}>{label}</Text>}
@@ -23,7 +22,6 @@ const PreviewLayout = ({ label, children, values, selectedValue, setSelectedValu
   </View>
 );
 
-/* -------------------- STATIC FLEX EXAMPLE -------------------- */
 const Flex = () => (
   <View style={styles.exampleBlock}>
     <Text style={styles.exampleTitle}>Flex Example</Text>
@@ -35,7 +33,6 @@ const Flex = () => (
   </View>
 );
 
-/* -------------------- FLEX DIRECTION -------------------- */
 const FlexDirectionBasics = () => {
   const [flexDirection, setFlexDirection] = useState('column');
   return (
@@ -51,7 +48,6 @@ const FlexDirectionBasics = () => {
   );
 };
 
-/* -------------------- DIRECTION LAYOUT -------------------- */
 const DirectionLayout = () => {
   const [direction, setDirection] = useState('ltr');
   return (
@@ -67,7 +63,6 @@ const DirectionLayout = () => {
   );
 };
 
-/* -------------------- JUSTIFY CONTENT -------------------- */
 const JustifyContentBasics = () => {
   const [justifyContent, setJustifyContent] = useState('flex-start');
   return (
@@ -83,7 +78,6 @@ const JustifyContentBasics = () => {
   );
 };
 
-/* -------------------- ALIGN ITEMS -------------------- */
 const AlignItemsLayout = () => {
   const [alignItems, setAlignItems] = useState('stretch');
   return (
@@ -99,7 +93,6 @@ const AlignItemsLayout = () => {
   );
 };
 
-/* -------------------- ALIGN SELF -------------------- */
 const AlignSelfLayout = () => {
   const [alignSelf, setAlignSelf] = useState('stretch');
   return (
@@ -115,7 +108,6 @@ const AlignSelfLayout = () => {
   );
 };
 
-/* -------------------- ALIGN CONTENT -------------------- */
 const AlignContentLayout = () => {
   const [alignContent, setAlignContent] = useState('flex-start');
   return (
@@ -134,7 +126,6 @@ const AlignContentLayout = () => {
   );
 };
 
-/* -------------------- FLEX WRAP -------------------- */
 const FlexWrapLayout = () => {
   const [flexWrap, setFlexWrap] = useState('wrap');
   return (
@@ -153,7 +144,6 @@ const FlexWrapLayout = () => {
   );
 };
 
-/* -------------------- FLEX INTERACTIVE -------------------- */
 const FlexInteractive = () => {
   const [powderblue, setPowderblue] = useState({ flexGrow: 0, flexShrink: 1, flexBasis: 50 });
   const [skyblue, setSkyblue] = useState({ flexGrow: 1, flexShrink: 0, flexBasis: 100 });
@@ -199,7 +189,6 @@ const BoxInfo = ({ color, flexBasis, flexShrink, flexGrow, setStyle }) => (
   </View>
 );
 
-/* -------------------- ROW & COLUMN GAP -------------------- */
 const RowGapAndColumnGap = () => {
   const [rowGap, setRowGap] = useState(10);
   const [columnGap, setColumnGap] = useState(10);
@@ -221,7 +210,6 @@ const RowGapAndColumnGap = () => {
   );
 };
 
-/* -------------------- WIDTH & HEIGHT -------------------- */
 const WidthHeightBasics = () => {
   const [widthType, setWidthType] = useState('auto');
   const [heightType, setHeightType] = useState('auto');
@@ -245,7 +233,6 @@ const WidthHeightBasics = () => {
   );
 };
 
-/* -------------------- POSITION -------------------- */
 const PositionLayout = () => {
   const [position, setPosition] = useState('relative');
 
@@ -258,7 +245,6 @@ const PositionLayout = () => {
   );
 };
 
-/* -------------------- APP -------------------- */
 export default function App() {
   return (
     <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 50 }}>
@@ -278,7 +264,6 @@ export default function App() {
   );
 }
 
-/* -------------------- STYLES -------------------- */
 const styles = StyleSheet.create({
   exampleBlock: { margin: 10, padding: 10, backgroundColor: '#eee', borderRadius: 10 },
   exampleTitle: { textAlign: 'center', fontSize: 22, marginBottom: 10, fontWeight: 'bold' },
